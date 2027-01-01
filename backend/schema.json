@@ -1,0 +1,72 @@
+{
+  "title": "Bookings",
+  "link": "Book",
+  "collections": [
+    {
+      "name": "options",
+      "label": "What you can book",
+      "kind": "catalog",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "seed": [
+        {
+          "name": "Standard"
+        },
+        {
+          "name": "Premium"
+        }
+      ]
+    },
+    {
+      "name": "bookings",
+      "label": "Make a booking",
+      "kind": "request",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Your name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "option",
+          "label": "Choose",
+          "type": "ref",
+          "required": true,
+          "from": "options"
+        },
+        {
+          "name": "date",
+          "label": "Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "time",
+          "label": "Time",
+          "type": "time",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email (for a confirmation)",
+          "type": "email",
+          "required": false
+        }
+      ],
+      "seed": []
+    }
+  ]
+}
