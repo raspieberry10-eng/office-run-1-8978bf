@@ -1,0 +1,126 @@
+{
+  "brand": "Community Physiotherapy",
+  "tagline": "Personal recovery, close to home.",
+  "theme": "emerald",
+  "notice": "",
+  "hero": {
+    "title": "Move with confidence again",
+    "text": "Thoughtful, evidence-based physiotherapy for sports injuries, rehabilitation and the everyday demands of busy lives. Request an appointment online and our clinic team will review your details.",
+    "cta": "Make a booking"
+  },
+  "highlights": [
+    {
+      "icon": "🤝",
+      "title": "Care built around you",
+      "text": "Your recovery plan starts with your goals, your daily routine and the way you want to move."
+    },
+    {
+      "icon": "📚",
+      "title": "Evidence-based treatment",
+      "text": "Assessments and treatment are guided by clinical evidence, explained in clear, everyday language."
+    },
+    {
+      "icon": "📅",
+      "title": "Simple appointment requests",
+      "text": "Choose a service, date and time online, and our team will review your request."
+    }
+  ],
+  "services": [
+    {
+      "icon": "🏃",
+      "title": "Sports injury physiotherapy",
+      "text": "Assessment and tailored rehabilitation for injuries affecting training, sport and active recreation."
+    },
+    {
+      "icon": "🦴",
+      "title": "Musculoskeletal care",
+      "text": "Support for back, neck, shoulder and joint concerns that limit comfort or movement."
+    },
+    {
+      "icon": "🧓",
+      "title": "Rehabilitation for older adults",
+      "text": "Progressive care focused on mobility, strength, balance and confidence in everyday activities."
+    },
+    {
+      "icon": "💼",
+      "title": "Work-related strain",
+      "text": "Practical assessment and treatment for pain linked to desk work, lifting and repetitive tasks."
+    },
+    {
+      "icon": "🚶",
+      "title": "Post-injury recovery",
+      "text": "Structured progression back to walking, exercise and the activities that matter to you."
+    },
+    {
+      "icon": "🎯",
+      "title": "Movement and strength guidance",
+      "text": "Personalised exercises and clear guidance to support steadier, more confident movement."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Choose your appointment",
+      "text": "Select your service, preferred date and time, then add your contact details."
+    },
+    {
+      "title": "Send your request",
+      "text": "Submit the form and our clinic team will receive your booking details for review."
+    },
+    {
+      "title": "Hear from the clinic",
+      "text": "The team will use the contact details you provide to follow up on your appointment."
+    }
+  ],
+  "about": {
+    "title": "A community clinic focused on your recovery",
+    "paragraphs": [
+      "We believe good physiotherapy begins with listening. Our approach pairs careful assessment with practical treatment and clear explanations, so you understand each stage of your care.",
+      "Whether you are returning to sport, rebuilding mobility or managing pain from a busy routine, your plan is shaped around what you need to do and enjoy."
+    ],
+    "values": [
+      {
+        "icon": "👂",
+        "title": "Listen first",
+        "text": "We take the time to understand your symptoms, history and goals."
+      },
+      {
+        "icon": "🧭",
+        "title": "Make care clear",
+        "text": "We explain our findings and recommendations without unnecessary jargon."
+      },
+      {
+        "icon": "🌱",
+        "title": "Build lasting progress",
+        "text": "We focus on practical steps that support movement beyond the clinic."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "What happens after I send a booking form?",
+      "a": "Our clinic team receives your request and reviews its details. Sending the form is not an instant confirmation, so please await a response from the clinic."
+    },
+    {
+      "q": "What services can I request online?",
+      "a": "You can choose from the treatment options listed in the booking form and share the date and time you prefer."
+    },
+    {
+      "q": "Can I pay or cancel my appointment online?",
+      "a": "Online payment and online appointment changes or cancellations are not offered through this website. Please speak with the clinic about these matters."
+    },
+    {
+      "q": "What information do I need to make a booking?",
+      "a": "You will need your name, phone number, email address and your preferred service, date and time."
+    }
+  ],
+  "contact": {
+    "title": "Start with a booking request",
+    "text": "Tell us what you need support with and your preferred appointment time, and our team will follow up using your contact details."
+  },
+  "look": "bold",
+  "layout": {
+    "n": 3,
+    "hero": "cards",
+    "cards": "grid"
+  }
+}
